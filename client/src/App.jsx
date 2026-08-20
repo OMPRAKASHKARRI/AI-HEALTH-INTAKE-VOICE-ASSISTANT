@@ -9,8 +9,9 @@ import './styles.css';
 
 function App() {
   // WebSocket
-  const { connected, error: wsError, send, on } = useWebSocket('ws://localhost:5000');
+const WS_URL = import.meta.env.VITE_WS_URL || 'ws://localhost:5000';
 
+const { connected, error: wsError, send, on } = useWebSocket(WS_URL);
   // Audio recording
   const { isRecording, recordingError, permissionDenied, startRecording, stopRecording } =
     useAudioRecorder();
