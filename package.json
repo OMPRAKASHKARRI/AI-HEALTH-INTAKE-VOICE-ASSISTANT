@@ -1,0 +1,13 @@
+{
+  "name": "voice-health-screener",
+  "version": "1.0.0",
+  "description": "AI-powered voice-driven health intake assistant",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm run dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
